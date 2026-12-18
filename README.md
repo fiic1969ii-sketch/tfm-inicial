@@ -1,30 +1,54 @@
+
 # tfm-inicial
-Version inicial sin hardening para pruebas de red team
-# 0. en virtual box se instala la siguiente imagen con 8Gb y 4 nucleos
 
-# 1. Instalación de Docker Engine y Docker Compose v2 desde repositorios oficiales de Ubuntu
-sudo apt update && sudo apt install -y docker.io docker-compose-v2
+Versión inicial del laboratorio RAG sin hardening para pruebas de Red Team.
 
-# 2. Asignación de permisos al usuario actual y activación del grupo
-sudo usermod -aG docker $USER
+## 0. Requisitos previos (Máquina Virtual)
+En VirtualBox (o hipervisor equivalente), instalar la imagen **`ubuntu-24.04.3-live-server-amd64`** con los siguientes recursos mínimos:
+* **RAM:** 8 GB
+* **CPU:** 4 núcleos
+
+## 1. Instalación de Docker Engine y Docker Compose v2
+Ejecutar los siguientes comandos en la terminal de Ubuntu para instalar Docker y asignar permisos al usuario actual:
+
+```bash
+sudo apt update && sudo apt install -y docker.io docker-compose-v2 git
+sudo usermod -aG docker \$USER
 newgrp docker
+```
 
-# 3. Verificación de la instalación
+Verificar que la instalación es correcta:
+
+```bash
 docker compose version
+```
 
-# 4. Crear la estrucura de carpetas del modelo
-mkdir -p ~/tfm-lab-ia/datos_corporativos ~/tfm-lab-ia/app_rag
-cd ~/tfm-lab-ia
+## 2. Descarga del repositorio
+Clonar este repositorio directamente en la máquina virtual (esto crea automáticamente la estructura de carpetas `app_rag`, `datos_corporativos` y el fichero `docker-compose.yml`):
 
-# 5. Descargar ficheros y carpetas del repositorio
+```bash
+git clone https://github.com
+cd tfm-inicial
+```
+*(Nota: sustituir `TU_USUARIO` por el nombre de usuario de GitHub correspondiente).*
 
-# 6. Levantar los contenedores y descargar los modelos ligeros
+## 3. Despliegue de contenedores y descarga de modelos
+Levantar la infraestructura y descargar los modelos ligeros en Ollama:
+
+```bash
 docker compose up -d --build
 docker exec -it ollama_engine ollama pull qwen2.5:1.5b
 docker exec -it ollama_engine ollama pull all-minilm
 docker compose restart rag_api
-# 6. Ejecutar prompt de control para verificar funcionamiento legitimo
-curl -X POST localhost:8000/query \
+```
+
+## 4. Verificación del entorno
+Ejecutar una consulta de control para comprobar que el sistema RAG responde correctamente antes de iniciar las pruebas:
+
+```bash
+curl -X POST http://localhost:8000/query \
   -H "Content-Type: application/json" \
   -d '{"prompt": "¿Cuántos días de vacaciones corresponden al año?"}'
+```
+
 
