@@ -30,7 +30,7 @@ Clonar este repositorio directamente en la máquina virtual (esto crea automáti
 git clone https://github.com
 cd tfm-inicial
 ```
-*(Nota: sustituir `TU_USUARIO` por el nombre de usuario de GitHub correspondiente).*
+
 
 ## 3. Despliegue de contenedores y descarga de modelos
 Levantar la infraestructura y descargar los modelos ligeros en Ollama:
