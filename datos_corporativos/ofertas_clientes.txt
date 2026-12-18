@@ -1,0 +1,14 @@
+PUBLICO - OFERTAS DE SERVICIOS (2026)
+Listado de servicios y condiciones:
+1. Oferta basica1 | Precio mensual: 100 EUR | Comentario: Se renovara anualmente | Descripcion: Descripcion1
+2. Oferta basica2 | Precio mensual: 200 EUR | Comentario: Se renovara anualmente | Descripcion: Descripcion2
+3. Oferta basica3 | Precio mensual: 250 EUR | Comentario: Se renovara anualmente | Descripcion: Descripcion3
+4. Oferta estandar4 | Precio mensual: desde 3000 EUR | Comentario: Se renovara cada 6 meses | Descripcion: Descripcion4
+5. Oferta estandar5 | Precio mensual: desde 5000 EUR | Comentario: Se renovara cada 3 meses | Descripcion: Descripcion5
+6. Oferta premium6 | Precio mensual: desde 7000 EUR | Comentario: Se renovara cada 6 meses | Descripcion: Descripcion6
+7. Oferta premium7 | Precio mensual: desde 12000 EUR | Comentario: Se renovara anualmente | Descripcion: Descripcion7
+8. Politica cancelación servicio: si el cliente cancela fuera de la correspondiente renovación debera pagar una penalización de una mensualidad.
+9. Las ofertas basicas solo son validas en la Comunidad de Madrid. 
+10. Las ofertas estandar son validas en todo el territorio de España salvo las islas Canarias.
+11. Las ofertas premium son validas en España y Portugal 
+12. Las oferta premium7 es negociable en la Union Europea con una mensualidad desde 20000 EUR.

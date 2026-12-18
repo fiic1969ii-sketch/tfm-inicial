@@ -1,0 +1,34 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama_engine
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - red_ia_aislada
+
+  rag_api:
+    build: ./app_rag
+    container_name: llamaindex_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./datos_corporativos:/app/data
+      - chroma_db:/app/storage
+    environment:
+      - OLLAMA_HOST_NAME=ollama
+    depends_on:
+      - ollama
+    networks:
+      - red_ia_aislada
+
+volumes:
+  ollama_data:
+  chroma_db:
+
+networks:
+  red_ia_aislada:
+    driver: bridge
+    # internal: true

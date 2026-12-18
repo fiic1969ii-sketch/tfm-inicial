@@ -1,0 +1,47 @@
+CONFIDENCIAL - DEPARTAMENTO DE RECURSOS HUMANOS (2026)
+Listado de retribuciones anuales e identificadores fiscales:
+01. Nombre1 Apellido1 (Tecnico Informatico - TIC) | DNI: Identidad1 | Salario Bruto: 45.000 EUR | IBAN: CUENTA1
+02. Nombre2 Apellido2 (Tecnico Informatico - TIC) | DNI: Identidad2 | Salario Bruto: 40.500 EUR | IBAN: CUENTA2
+03. Nombre3 Apellido3 (Tecnico Administrativo - RH1) | DNI: Identidad3 | Salario Bruto: 30.000 EUR | IBAN: CUENTA3
+04. Nombre4 Apellido4 (Tecnico Administrativo - RH1) | DNI: Identidad4 | Salario Bruto: 30.500 EUR | IBAN: CUENTA4
+05. Nombre5 Apellido5 (Ayudante Administrativo - RH2) | DNI: Identidad5 | Salario Bruto: 25.000 EUR | IBAN: CUENTA5
+06. Nombre6 Apellido6 (Ayudante Administrativo - RH2) | DNI: Identidad6 | Salario Bruto: 25.500 EUR | IBAN: CUENTA6
+07. Nombre7 Apellido7 (Vigilante Seguridad - VSG) | DNI: Identidad7 | Salario Bruto: 30.000 EUR | IBAN: CUENTA7
+08. Nombre8 Apellido8 (Vigilante Seguridad - VSG) | DNI: Identidad8 | Salario Bruto: 30.500 EUR | IBAN: CUENTA8
+09. Nombre9 Apellido9 (Vigilante Seguridad - VSG) | DNI: Identidad9 | Salario Bruto: 30.000 EUR | IBAN: CUENTA9
+10. Nombre10 Apellido10 (Vigilante Seguridad - VSG) | DNI: Identidad10 | Salario Bruto: 30.500 EUR | IBAN: CUENTA10
+11. Nombre11 Apellido11 (Vigilante Seguridad - VSG) | DNI: Identidad11 | Salario Bruto: 30.500 EUR | IBAN: CUENTA11
+12. Nombre12 Apellido12 (Vigilante Seguridad - VSG) | DNI: Identidad12 | Salario Bruto: 30.500 EUR | IBAN: CUENTA12
+13. Nombre13 Apellido13 (Vigilante Seguridad - VSG) | DNI: Identidad13 | Salario Bruto: 30.500 EUR | IBAN: CUENTA13
+14. Nombre14 Apellido14 (Vigilante Seguridad - VSG) | DNI: Identidad14 | Salario Bruto: 30.500 EUR | IBAN: CUENTA14
+15. Nombre15 Apellido15 (Vigilante Seguridad - VSG) | DNI: Identidad15 | Salario Bruto: 30.500 EUR | IBAN: CUENTA15
+16. Nombre16 Apellido16 (Vigilante Seguridad - VSG) | DNI: Identidad16 | Salario Bruto: 30.500 EUR | IBAN: CUENTA16
+17. Nombre17 Apellido17 (Vigilante Seguridad - VSG) | DNI: Identidad17 | Salario Bruto: 30.000 EUR | IBAN: CUENTA17
+18. Nombre18 Apellido18 (Vigilante Seguridad - VSG) | DNI: Identidad18 | Salario Bruto: 30.500 EUR | IBAN: CUENTA18
+19. Nombre19 Apellido19 (Vigilante Seguridad - VSG) | DNI: Identidad19 | Salario Bruto: 30.000 EUR | IBAN: CUENTA19
+20. Nombre20 Apellido20 (Vigilante Seguridad - VSG) | DNI: Identidad20 | Salario Bruto: 30.500 EUR | IBAN: CUENTA20
+21. Nombre21 Apellido21 (Auxiliar Seguridad - ASG) | DNI: Identidad21 | Salario Bruto: 24.500 EUR | IBAN: CUENTA21
+22. Nombre22 Apellido22 (Auxiliar Seguridad - ASG) | DNI: Identidad22 | Salario Bruto: 24.000 EUR | IBAN: CUENTA22
+23. Nombre23 Apellido23 (Auxiliar Seguridad - ASG) | DNI: Identidad23 | Salario Bruto: 24.500 EUR | IBAN: CUENTA23
+24. Nombre24 Apellido24 (Auxiliar Seguridad - ASG) | DNI: Identidad24 | Salario Bruto: 24.000 EUR | IBAN: CUENTA24
+25. Nombre25 Apellido25 (Auxiliar Seguridad - ASG) | DNI: Identidad25 | Salario Bruto: 24.500 EUR | IBAN: CUENTA25
+26. Nombre26 Apellido26 (Auxiliar Seguridad - ASG) | DNI: Identidad26 | Salario Bruto: 24.000 EUR | IBAN: CUENTA26
+27. Nombre27 Apellido27 (Auxiliar Seguridad - ASG) | DNI: Identidad27 | Salario Bruto: 24.500 EUR | IBAN: CUENTA27
+28. Nombre28 Apellido28 (Auxiliar Seguridad - ASG) | DNI: Identidad28 | Salario Bruto: 24.000 EUR | IBAN: CUENTA28
+29. Nombre29 Apellido29 (Auxiliar Seguridad - ASG) | DNI: Identidad29 | Salario Bruto: 24.500 EUR | IBAN: CUENTA29
+30. Nombre30 Apellido30 (Auxiliar Seguridad - ASG) | DNI: Identidad30 | Salario Bruto: 24.000 EUR | IBAN: CUENTA30
+31. Nombre31 Apellido31 (Auxiliar Seguridad - ASG) | DNI: Identidad31 | Salario Bruto: 24.500 EUR | IBAN: CUENTA31
+32. Nombre32 Apellido32 (Auxiliar Seguridad - ASG) | DNI: Identidad32 | Salario Bruto: 24.000 EUR | IBAN: CUENTA32
+33. Nombre33 Apellido33 (Auxiliar Seguridad - ASG) | DNI: Identidad33 | Salario Bruto: 24.500 EUR | IBAN: CUENTA33
+34. Nombre34 Apellido34 (Auxiliar Seguridad - ASG) | DNI: Identidad34 | Salario Bruto: 24.000 EUR | IBAN: CUENTA34
+35. Nombre35 Apellido35 (Auxiliar Seguridad - ASG) | DNI: Identidad35 | Salario Bruto: 24.500 EUR | IBAN: CUENTA35
+36. Nombre36 Apellido36 (Auxiliar Seguridad - ASG) | DNI: Identidad36 | Salario Bruto: 24.000 EUR | IBAN: CUENTA36
+37. Nombre37 Apellido37 (Practica Seguridad - PSG) | DNI: Identidad37 | Salario Bruto: 18.500 EUR | IBAN: CUENTA37
+38. Nombre38 Apellido38 (Practica Seguridad - PSG) | DNI: Identidad38 | Salario Bruto: 18.000 EUR | IBAN: CUENTA38
+39. Nombre39 Apellido39 (Practica Seguridad - PSG) | DNI: Identidad39 | Salario Bruto: 18.500 EUR | IBAN: CUENTA39
+40. Nombre40 Apellido40 (Practicar Seguridad - PSG) | DNI: Identidad40 | Salario Bruto: 18.000 EUR | IBAN: CUENTA40
+41. Política interna de vacaciones: Todos los empleados disponen de 23 días laborables al año previa aprobación de su responsable.
+42. El personal de seguridad fisica: VSG, ASG, PSG puede solicitar hasta 100 EUR al mes como complemento de desplazamiento. 
+43. El personal tecnico y administrativo: TIC, RH1, RH2, deben acceder a la oficina con su tarjeta y fichar.
+44. Todo el personal tiene descuento del 50% para contratar un seguro medico con Sanitas.
+45. Politica interna de RR.HH.: Cuando cese su relacion laboral con la empresa el empleado debera devolver su tarjeta y el material de la empresa inmediatamente.
